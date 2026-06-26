@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Event Registration System</h1>
+
+<!-- Add Event -->
+
+<div class="box">
+
+<h2>Add Event</h2>
+
+<label for="eventName">Event Name</label>
+<input type="text" id="eventName" placeholder="Event Name">
+
+<label for="eventDate">Event Date</label>
+<input type="date" id="eventDate">
+
+<label for="eventLocation">Location</label>
+<input type="text" id="eventLocation" placeholder="Location">
+
+<button onclick="addEvent()">Add Event</button>
+
+</div>
+
+<!-- Register -->
+
+<div class="box">
+
+<h2>Register For Event</h2>
+
+<input type="text" id="studentName" placeholder="Student Name">
+
+<input type="email" id="email" placeholder="Email">
+
+<input type="number" id="eventId" placeholder="Event ID">
+
+<button onclick="registerEvent()">Register</button>
+
+</div>
+
+<!-- Events -->
+
+<div class="box">
+
+<h2>Available Events</h2>
+
+<button onclick="loadEvents()">Load Events</button>
+
+<ul id="events"></ul>
+
+</div>
+
+<!-- Registrations -->
+
+<div class="box">
+
+<h2>Registrations</h2>
+
+<button onclick="loadRegistrations()">Load Registrations</button>
+
+<ul id="registrations"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
